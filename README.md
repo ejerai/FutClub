@@ -1,6 +1,6 @@
 # FutClub
 
-Aplikasi komunitas olahraga berbasis Android, dibuat untuk UAS Mobile Programming (PG119) - Kelompok AL. FutClub memungkinkan pengguna menemukan, membuat, dan bergabung dengan komunitas olahraga berdasarkan kategori minat masing-masing.
+Aplikasi komunitas olahraga berbasis Android, FutClub memungkinkan pengguna menemukan, membuat, dan bergabung dengan komunitas olahraga berdasarkan kategori minat masing-masing.
 
 ## Daftar Isi
 
