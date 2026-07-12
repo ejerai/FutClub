@@ -1,6 +1,7 @@
 # FutClub
 
-Aplikasi komunitas olahraga berbasis Android, FutClub memungkinkan pengguna menemukan, membuat, dan bergabung dengan komunitas olahraga berdasarkan kategori minat masing-masing. Jangan lupa FutClub backend nya di download lalu di rename ujung file menjadi futclubbackend.zip dan di ekstrak lalu copy di htdocs.
+Aplikasi komunitas olahraga berbasis Android, FutClub memungkinkan pengguna menemukan, membuat, dan bergabung dengan komunitas olahraga berdasarkan kategori minat masing-masing. 
+<br>Jangan lupa FutClub backend nya di download lalu di rename ujung file menjadi futclub-backend.zip dan di ekstrak lalu copy di htdocs.
 
 ## Daftar Isi
 
